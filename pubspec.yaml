@@ -10,7 +10,6 @@ environment:
 dependencies:
   genkit: ^0.11.1
   genkit_google_genai: ^0.2.2
-  genkit_shelf: ^0.1.2
   http: ^1.5.0
   schemantic: ^0.1.0
   shelf: ^1.4.2
@@ -19,4 +18,3 @@ dependencies:
 
 dev_dependencies:
   lints: ^6.0.0
-  build_runner: ^2.12.2
